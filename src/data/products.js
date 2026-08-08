@@ -15,6 +15,7 @@ import fifteen from "./images/fifteen.jpeg";
 import sixteen from "./images/sixteen.jpeg";
 import seventeen from "./images/seventeen.jpeg";
 
+
 const products = [
   {
     id: 1,
@@ -28,7 +29,7 @@ const products = [
     id: 2,
     name: "Fendi Square Optical Eyeglass Frame – Black & Red",
     category: "Optical Glasses / Prescription Eyeglass Frame",
-    price: 65000,
+    price: 35000,
     description: "Elevate your eyewear collection with the Fendi Square Optical Eyeglass Frame in a striking black and red color combination. These unisex frames feature an oversized square shape, glossy black front, and red temples adorned with the iconic gold FF logo. Perfect for prescription lenses or fashion wear, they offer both style and comfort.",
     image: second,
   },
@@ -36,7 +37,7 @@ const products = [
     id: 3,
     name: "Givenchy Women's Gradient Square Optical Eyeglasses (Green/Clear)",
     category: "Optical Glasses / Prescription Eyeglass Frame",
-    price: 60000,
+    price: 35000,
     description: "Elevate your style with these elegant Givenchy optical eyeglasses. Featuring a bold square frame with a teal-to-clear gradient finish, gold-tone logo accents, and lightweight acetate construction for all-day comfort. Suitable for prescription lenses and perfect for both professional and casual wear.",
     image: third,
   },
@@ -44,7 +45,7 @@ const products = [
     id: 4,
     name: "Salvatore Ferragamo Bold Square Optical Frame (Black/Red)",
     category: "Optical Glasses / Prescription Eyeglass Frame",
-    price: 65000,
+    price: 35000,
     description: "Upgrade your style with the Salvatore Ferragamo Bold Square Optical Frame. Featuring a sleek black acetate front, red temples, and the signature gold Ferragamo logo, this full-rim square frame offers modern elegance and all-day comfort. Compatible with prescription and blue-light lenses, it's perfect for everyday wear.",
     image: fourth,
   },
@@ -52,7 +53,7 @@ const products = [
     id: 5,
     name: "Ray-Ban Wayfarer Classic Black Sunglasses",
     category: "Sunglasses/Fashion Eyewear",
-    price: 70000,
+    price: 35000,
     description: "The Ray-Ban Wayfarer Classic Sunglasses feature the iconic square frame with a durable black finish and dark UV-protective lenses. Lightweight and comfortable, they're perfect for everyday wear, driving, travel, and outdoor adventures, offering timeless style for both men and women.",
     image: fifth,
   },
@@ -60,16 +61,16 @@ const products = [
     id: 6,
     name: "Moscot Originals Square Optical Eyeglass Frame – Black",
     category: "Optical Glasses / Prescription Eyeglass Frame",
-    price: 45000,
+    price: 35000,
     description: "Achieve a timeless look with this Moscot Originals square optical frame. Crafted from premium black acetate with signature rivet detailing and subtle gold branding, it offers lightweight comfort and lasting durability. Compatible with prescription, blue-light, or clear lenses, it's perfect for both professional and casual wear.",
     image: sixth,
   },
   {
     id: 7,
-    name: "Tommy Hilfiger Sport Wraparound Sunglasses",
+    name: "Tommy Jeans Rectangular Optical Frame (Black/Red)",
     category: "Sunglasses/Fashion Eyewear",
     price: 35000,
-    description: "Stay stylish and protected with these Tommy Hilfiger Sport Wraparound Sunglasses. Featuring a lightweight wraparound frame, polarized lenses for reduced glare and enhanced clarity, and subtle Tommy Hilfiger branding, they're perfect for sports, driving, and everyday outdoor wear.",
+    description: "Stay stylish and protected with these Tommy Jeans Rectangular Optical Frames. Featuring a lightweight rectangular frame, polarized lenses for reduced glare and enhanced clarity, and subtle Tommy Jeans branding, they're perfect for sports, driving, and everyday outdoor wear.",
     image: seventh,
   },
   {
@@ -90,18 +91,18 @@ const products = [
   },
   {
     id: 10,
-    name: "Fendi FF Logo Square Optical Frame (Black/Red)",
+    name: "Prada Bold Square Optical Frame (Black/Tortoise)",
     category: "Unisex Optical Glasses",
     price: 35000,
-    description: "A premium Fendi optical frame featuring a bold black square front with stylish red temples and the signature gold FF logo. Crafted in Italy, it offers a modern luxury look, durability, and all-day comfort for everyday wear.",
+    description: "A premium Prada optical frame featuring a bold square black acetate front with stylish tortoise-pattern temples. Designed for a modern, sophisticated look, it offers durability, comfort, and is suitable for everyday prescription lenses.",
     image: tenth,
   },
   {
     id: 11,
-    name: "Moscot Originals Square Acetate Optical Frame (Black)",
+    name: "Chanel Gradient Blue & Peach Square Optical Frame",
     category: "Unisex Optical Eyeglasses",
     price: 35000,
-    description: "A premium Moscot Originals acetate optical frame with a classic square design, signature rivet details, and a lightweight, durable build. Perfect for everyday wear with a timeless, sophisticated style.",
+    description: "A premium Chanel square optical frame featuring a stylish transparent gradient blue-to-peach acetate front, slim translucent temples, and the iconic CC logo at the hinges. Lightweight, elegant, and ideal for everyday prescription lenses or fashion wear.",
     image: eleventh,
   },
   {
