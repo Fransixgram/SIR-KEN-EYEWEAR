@@ -15,10 +15,13 @@ export default function ProductCard({ product }) {
   }
 
   const message = encodeURIComponent(
-    `Hi ClearView Eyewear, I'd like to order the "${product.name}" (${formatNaira(
-      product.price
-    )}). Is it available?`
-  );
+  `Hi Sir Ken Eyewear, I'd like to order the "${product.name}" (${formatNaira(
+    product.price
+  )}). Is it available?
+
+Product image:
+${product.image}`
+);
   const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 
   return (

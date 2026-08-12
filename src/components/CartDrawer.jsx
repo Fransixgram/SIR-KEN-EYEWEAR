@@ -31,13 +31,12 @@ function validate(values) {
 }
 
 function buildWhatsappMessage({ values, items, subtotal }) {
-  const lines = items.map(
-    (item) =>
-      `• ${item.name} ×${item.quantity} — ${formatNaira(
-        item.price * item.quantity
-      )}`
-  );
-
+  const lines = items.flatMap((item) => [
+    `• ${item.name} ×${item.quantity} — ${formatNaira(
+      item.price * item.quantity
+    )}`,
+    `  Product image: ${item.image}`,
+  ]);
   const message = [
     "Hello, I'd like to place an order.",
     "",
